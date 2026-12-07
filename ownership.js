@@ -366,6 +366,7 @@ function renderMissingProjects() {
     ashfordvale: "Ashford Vale LLP — concept",
     harborglobal: "Harbor Global LLP — concept",
     nmf: "Nate McMillan Foundation",
+    temperaturepros: "Temperature Pros LLC",
     saltmarsh: "Saltmarsh Co. — concept",
   };
 
@@ -392,6 +393,7 @@ function restoreProjectById(id) {
     ashfordvale: "Ashford Vale LLP — concept",
     harborglobal: "Harbor Global LLP — concept",
     nmf: "Nate McMillan Foundation",
+    temperaturepros: "Temperature Pros LLC",
     saltmarsh: "Saltmarsh Co. — concept",
   };
   const label = labels[id] || id;

@@ -349,7 +349,7 @@ const FLIPPER_PROJECTS = [
   { id: "scopesignal", title: "ScopeSignal", tag: "Product" },
   { id: "tradeverified", title: "TradeVerified", tag: "Product" },
   { id: "knightsplay", title: "Knights Play", tag: "Wayfinding" },
-  { id: "ashfordvale", title: "Ashford Vale", tag: "Web" },
+  { id: "temperaturepros", title: "Temperature Pros", tag: "Web" },
   { id: "nmf", title: "Nate McMillan Foundation", tag: "Web" },
 ];
 
@@ -551,6 +551,7 @@ const WORK_PREVIEWS = {
   ashfordvale: { src: "assets/work/av-home.png", caption: "Ashford Vale, Web" },
   harborglobal: { src: "assets/work/hg-home.png", caption: "Harbor Global, Web" },
   nmf: { src: "assets/work/nmf-home.png", caption: "Nate McMillan Foundation, Web" },
+  temperaturepros: { src: "assets/work/tp-home.png", caption: "Temperature Pros, Web" },
   saltmarsh: { src: "assets/work/sm-home.png", caption: "Saltmarsh · Product Launch" },
 };
 

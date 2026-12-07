@@ -76,6 +76,12 @@
       webp: "",
       alt: "Nate McMillan Foundation mentoring website homepage",
     },
+    temperaturepros: {
+      color: "#0E1A2B",
+      src: "assets/work/hero-tp.png",
+      webp: "",
+      alt: "Temperature Pros HVAC website homepage",
+    },
     saltmarsh: {
       color: "#1A4F4E",
       src: "assets/work/sm-home.png",
